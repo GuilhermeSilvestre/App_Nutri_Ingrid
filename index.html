@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meu Plano Alimentar</title>
+    <meta name="description" content="Monte suas refeicoes de forma simples: porcoes, medidas em gramas e trocas — tudo em um lugar." />
+    <meta name="theme-color" content="#2E5D4B" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="icon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteudo</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./" aria-label="Inicio">
+          <img class="brand-icon" src="icon.png" alt="" width="40" height="40" />
+          <span class="brand-text">
+            <strong>Meu Plano</strong>
+            <small>Alimentar</small>
+          </span>
+        </a>
+        <div class="header-meta">
+          <span class="pill-kcal" id="pill-total" title="Meta diaria"></span>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo" class="container">
+      <section class="hero">
+        <p class="eyebrow">Plano de <span id="hero-nome">—</span></p>
+        <h1>Monte sua<br /><span class="serif-accent">refeicao.</span></h1>
+        <p class="lede">Toque em um grupo de alimento para ver <strong>o que vale 1 porcao</strong> em gramas e medidas caseiras. Simples assim.</p>
+      </section>
+
+      <nav class="tabs" aria-label="Secoes">
+        <button class="tab is-active" data-tab="plano" type="button">Meu dia</button>
+        <button class="tab" data-tab="alimentos" type="button">Alimentos</button>
+        <button class="tab" data-tab="prontos" type="button">Pratos prontos</button>
+        <button class="tab" data-tab="trocas" type="button">Trocas</button>
+      </nav>
+
+      <!-- ABA: MEU DIA -->
+      <section class="panel is-active" id="panel-plano">
+        <div class="panel-head">
+          <div>
+            <h2>Suas refeicoes</h2>
+            <p class="muted">As porcoes do seu plano. Toque em cada item para ver as opcoes em gramas.</p>
+          </div>
+        </div>
+        <div class="meals" id="meals"></div>
+        <p class="footnote">* As porcoes e calorias vem do seu plano (PDF). Os alimentos equivalentes vem da Lista de Substituicao (Clinica Borgo, 2023).</p>
+      </section>
+
+      <!-- ABA: ALIMENTOS -->
+      <section class="panel" id="panel-alimentos">
+        <div class="panel-head">
+          <div>
+            <h2>Todos os alimentos</h2>
+            <p class="muted">Escolha um grupo e veja quanto vale <strong>1 porcao</strong> em medida caseira e gramas.</p>
+          </div>
+        </div>
+        <div class="filter-bar">
+          <label class="search-wrap" for="busca-alimento">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="busca-alimento" type="search" placeholder="Buscar alimento… (ex.: arroz, banana, frango)" autocomplete="off" />
+          </label>
+        </div>
+        <div class="chips" id="chips-grupos" aria-label="Grupos de alimentos"></div>
+        <div class="group-banner" id="group-banner"></div>
+        <div class="food-list" id="food-list"></div>
+      </section>
+
+      <!-- ABA: PRATOS PRONTOS -->
+      <section class="panel" id="panel-prontos">
+        <div class="panel-head">
+          <div>
+            <h2>Pratos prontos</h2>
+            <p class="muted">Calorias de preparacoes comuns, para quando voce comer fora do basico.</p>
+          </div>
+        </div>
+        <div class="filter-bar">
+          <label class="search-wrap" for="busca-pronto">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="busca-pronto" type="search" placeholder="Buscar prato… (ex.: pizza, sopa, lasanha)" autocomplete="off" />
+          </label>
+        </div>
+        <div class="chips" id="chips-prontos" aria-label="Categorias"></div>
+        <div class="prontos-list" id="prontos-list"></div>
+      </section>
+
+      <!-- ABA: TROCAS -->
+      <section class="panel" id="panel-trocas">
+        <div class="panel-head">
+          <div>
+            <h2>Trocas inteligentes</h2>
+            <p class="muted">Pode substituir? Pode — desde que respeite a equivalencia. Veja como trocar sem sair do plano.</p>
+          </div>
+        </div>
+        <div class="swap-grid" id="swap-grid"></div>
+
+        <div class="free-card">
+          <div class="free-card-head">
+            <span class="free-badge">a vontade</span>
+            <h3>Pode usar livremente</h3>
+          </div>
+          <ul class="free-list" id="free-list"></ul>
+        </div>
+
+        <div class="note-card">
+          <h3>Observacoes do plano</h3>
+          <ul class="note-list">
+            <li>Os valores em <strong>gramas</strong> sao da parte comestivel do alimento.</li>
+            <li>Verduras (folhas e legumes do grupo) tem poucas calorias — capriche no volume.</li>
+            <li>Prefira preparacoes grelhadas, assadas, cozidas ou refogadas com pouco oleo.</li>
+            <li>Ao sair do plano, nao compense com restricao depois. So retome a rotina.</li>
+            <li>Em caso de duvida, siga a orientacao do seu nutricionista.</li>
+          </ul>
+          <p class="note-source">Fonte da lista de substituicao: Clinica Borgo / TBCA. Plano individual de Ingrid Ohana de Pina Xavier.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Feito para facilitar, nao para complicar.</p>
+        <p class="footer-muted">Seus dados ficam so neste aparelho.</p>
+      </div>
+    </footer>
+
+    <!-- MODAL: opcoes de um grupo -->
+    <div class="modal" id="modal" aria-hidden="true">
+      <div class="modal-backdrop" id="modal-backdrop"></div>
+      <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-handle" aria-hidden="true"></div>
+        <div class="modal-head">
+          <div class="modal-head-text">
+            <p class="modal-eyebrow" id="modal-eyebrow">1 porcao equivale a</p>
+            <h2 id="modal-title">—</h2>
+            <p class="modal-sub" id="modal-sub"></p>
+          </div>
+          <button class="modal-close" id="modal-close" type="button" aria-label="Fechar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+        <div class="modal-qty" id="modal-qty"></div>
+        <label class="search-wrap modal-search" for="busca-modal">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="busca-modal" type="search" placeholder="Filtrar neste grupo…" autocomplete="off" />
+        </label>
+        <div class="modal-list" id="modal-list"></div>
+      </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

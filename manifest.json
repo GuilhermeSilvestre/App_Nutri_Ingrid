@@ -1,0 +1,21 @@
+{
+  "name": "Meu Plano Alimentar",
+  "short_name": "Meu Plano",
+  "description": "Monte suas refeicoes com porcoes, medidas em gramas e trocas, baseado no seu plano.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#2E5D4B",
+  "categories": ["food", "health", "lifestyle"],
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
