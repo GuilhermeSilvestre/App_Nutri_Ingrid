@@ -1,3 +1,5 @@
+https://guilhermesilvestre.github.io/App_Nutri_Ingrid/
+
 # Meu Plano Alimentar
 
 App web simples (abre no navegador, funciona offline) para facilitar a montagem das refeicoes do plano, usando os 3 PDFs da pasta como base.
