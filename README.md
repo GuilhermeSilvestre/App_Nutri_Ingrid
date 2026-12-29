@@ -6,16 +6,16 @@ App web simples (abre no navegador, funciona offline) para facilitar a montagem 
 
 ## O que o app faz
 
-- **Meu dia**: mostra as refeicoes do plano (cafe da manha, almoco, lanche, jantar) com as porcoes de cada grupo.
-- **Porcao -> gramas**: ao tocar em um item do plano, o app abre as opcoes do grupo ja convertidas para a quantidade do plano (ex.: 3 porcoes de carne = 120 g de file de frango). Mostra tambem a medida caseira e os gramas por porcao.
-- **Alimentos**: lista completa dos grupos com a equivalencia "1 porcao = X kcal" e os alimentos com medida caseira + gramas.
-- **Pratos prontos**: preparacoes comuns com calorias (lanches, sopas, salgados, pizzas etc.).
-- **Trocas**: regras de substituicao entre grupos e itens livres.
+- **Meu dia** mostra o peso de cada item da refeição. Ao tocar em um item, você pode escolher outro alimento do grupo com o peso já calculado para a refeição.
+- **Alimentos** permite pesquisar em todos os grupos e mostra o peso e a medida caseira por porção.
+- **Pratos prontos** mostra o peso e as calorias da porção descrita na fonte.
+- **Trocas** reúne as equivalências entre grupos e a lista de itens livres.
+- **Registrar peso** permite salvar a pesagem de uma porção quando a fonte só traz a medida caseira ou o volume. Os pesos registrados e as escolhas das refeições ficam no navegador. O símbolo ≈ indica um peso estimado com uma referência externa.
 
 ## Como usar
 
 1. Abra o arquivo `index.html` no navegador (duplo clique).
-2. Na aba **Meu dia**, toque em um alimento do plano para ver as opcoes em gramas.
+2. Em **Meu dia**, escolha a refeição. Toque em um alimento para trocar.
 3. Use a busca para encontrar um alimento ou prato.
 
 Para instalar como app (PWA), rode um servidor local na pasta e abra no navegador:

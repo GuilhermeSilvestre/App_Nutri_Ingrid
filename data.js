@@ -5,25 +5,26 @@ window.DADOS = {
     "refeicoes": [
       {
         "id": "cafe",
-        "nome": "Cafe da manha",
+        "nome": "Café da manhã",
+        "nomeCurto": "Café",
         "icone": "☕",
         "kcal": 195,
         "itens": [
-          { "grupo": "Carboidratos", "porcoes": 1 },
-          { "grupo": "Laticinios", "porcoes": 1 }
+          { "grupo": "Carboidratos", "porcoes": 1, "sugestao": "Pão francês" },
+          { "grupo": "Laticinios", "porcoes": 1, "sugestao": "Queijo minas" }
         ]
       },
       {
         "id": "almoco",
-        "nome": "Almoco",
+        "nome": "Almoço",
         "icone": "🍽️",
         "kcal": 387,
         "itens": [
-          { "grupo": "Carboidratos", "porcoes": 1 },
-          { "grupo": "Feijoes", "porcoes": 2 },
-          { "grupo": "Verduras", "porcoes": 5 },
-          { "grupo": "Carnes", "porcoes": 3 },
-          { "grupo": "Gorduras", "porcoes": 1 }
+          { "grupo": "Carboidratos", "porcoes": 1, "sugestao": "Arroz branco ou integral cozido" },
+          { "grupo": "Feijoes", "porcoes": 2, "sugestao": "Feijão com caldo" },
+          { "grupo": "Verduras", "porcoes": 5, "sugestao": "Brócolis cozido" },
+          { "grupo": "Carnes", "porcoes": 3, "sugestao": "Filé de frango" },
+          { "grupo": "Gorduras", "porcoes": 1, "sugestao": "Azeite de oliva" }
         ]
       },
       {
@@ -32,8 +33,8 @@ window.DADOS = {
         "icone": "🍎",
         "kcal": 190,
         "itens": [
-          { "grupo": "Frutas", "porcoes": 2 },
-          { "grupo": "Laticinios", "porcoes": 1 }
+          { "grupo": "Frutas", "porcoes": 2, "sugestao": "Banana" },
+          { "grupo": "Laticinios", "porcoes": 1, "sugestao": "Queijo cottage" }
         ]
       },
       {
@@ -42,11 +43,11 @@ window.DADOS = {
         "icone": "🌙",
         "kcal": 286,
         "itens": [
-          { "grupo": "Carboidratos", "porcoes": 1 },
-          { "grupo": "Verduras", "porcoes": 3 },
-          { "grupo": "Carnes", "porcoes": 2 },
-          { "grupo": "Gorduras", "porcoes": 1 },
-          { "grupo": "Feijoes", "porcoes": 1 }
+          { "grupo": "Carboidratos", "porcoes": 1, "sugestao": "Arroz branco ou integral cozido" },
+          { "grupo": "Verduras", "porcoes": 3, "sugestao": "Brócolis cozido" },
+          { "grupo": "Carnes", "porcoes": 2, "sugestao": "Filé de frango" },
+          { "grupo": "Gorduras", "porcoes": 1, "sugestao": "Azeite de oliva" },
+          { "grupo": "Feijoes", "porcoes": 1, "sugestao": "Feijão com caldo" }
         ]
       }
     ]
@@ -128,7 +129,7 @@ window.DADOS = {
       { "nome": "Pao de forma light", "medida": "1 fatia e meia" },
       { "nome": "Pao de milho", "medida": "1/2 unidade media" },
       { "nome": "Pao de queijo", "medida": "1/2 unidade" },
-      { "nome": "Pao frances", "medida": "1/2 unidade" },
+      { "nome": "Pão francês", "medida": "1/2 unidade", "gramas": "25 g", "referencia": "https://www.santos.sp.gov.br/static/files_www/conteudo/SEDUC/EducaSatos/6o_ano_versao_para_impressao_uso_em_casa.pdf#page=16" },
       { "nome": "Pao hot dog", "medida": "1/2 unidade" },
       { "nome": "Pao multigraos", "medida": "porcao", "gramas": "25 g" },
       { "nome": "Pao sem gluten", "medida": "porcao", "gramas": "25 g" },
@@ -150,7 +151,7 @@ window.DADOS = {
     "Feijoes": [
       { "nome": "Ervilha fresca cozida", "medida": "1 colher de sopa", "gramas": "25 g" },
       { "nome": "Ervilha enlatada drenada", "medida": "1 colher de sopa", "gramas": "20 g" },
-      { "nome": "Feijao com caldo", "medida": "1 colher de sopa", "gramas": "25 g" },
+      { "nome": "Feijão com caldo", "medida": "1 colher de sopa", "gramas": "25 g" },
       { "nome": "Grao-de-bico cozido", "medida": "1 colher de sopa", "gramas": "20 g" },
       { "nome": "Lentilha cozida", "medida": "1 colher de sopa", "gramas": "20 g" },
       { "nome": "Soja cozida", "medida": "1 colher de sopa", "gramas": "15 g" }
@@ -200,7 +201,7 @@ window.DADOS = {
     ],
     "Verduras": [
       { "nome": "Abobora cozida", "medida": "1 colher de sobremesa" },
-      { "nome": "Abobrinha cozida", "medida": "1 colher de sopa e meia" },
+      { "nome": "Abobrinha cozida", "medida": "1 colher de sopa e meia", "gramas": "30 g", "referencia": "https://www.tbca.net.br/base-dados/int_composicao_alimentos_2_edit.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=YjQ45kcZvW4hAk7D3zTaow%3D%3D" },
       { "nome": "Acelga cozida", "medida": "1 colher de sopa e meia" },
       { "nome": "Acelga crua (picada)", "medida": "5 colheres de sopa" },
       { "nome": "Agriao", "medida": "11 ramos" },
@@ -213,7 +214,7 @@ window.DADOS = {
       { "nome": "Bertalha refogada", "medida": "1/2 colher de sopa" },
       { "nome": "Beterraba cozida", "medida": "1 fatia e meia" },
       { "nome": "Beterraba crua ralada", "medida": "1 colher de sopa" },
-      { "nome": "Brocolis cozido", "medida": "2 colheres de sopa" },
+      { "nome": "Brócolis cozido", "medida": "2 colheres de sopa", "gramas": "30 g", "referencia": "https://www.tbca.net.br/base-dados/int_composicao_alimentos_2_edit.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=GZzu8FRyInu2h2jsgc8xrQ%3D%3D" },
       { "nome": "Broto de alfafa cru", "medida": "1 xicara de cha" },
       { "nome": "Broto de feijao cozido", "medida": "1 colher de servir" },
       { "nome": "Cenoura cozida", "medida": "4 fatias" },
@@ -307,7 +308,7 @@ window.DADOS = {
       { "nome": "Carre", "medida": "1/3 unidade media" },
       { "nome": "Coracao de frango", "medida": "2 unidades" },
       { "nome": "Espetinho de carne", "medida": "1/2 unidade" },
-      { "nome": "File de frango", "medida": "1/3 unidade", "gramas": "40 g" },
+      { "nome": "Filé de frango", "medida": "1/3 unidade", "gramas": "40 g" },
       { "nome": "Frango sobrecoxa cozida sem pele", "medida": "1/3 sobrecoxa" },
       { "nome": "Hamburguer", "medida": "1/2 unidade" },
       { "nome": "Linguado grelhado", "medida": "1/2 file medio" },
@@ -345,7 +346,7 @@ window.DADOS = {
       { "nome": "Amendoas", "medida": "6 unidades" },
       { "nome": "Amendoim", "medida": "porcao", "gramas": "6 g" },
       { "nome": "Azeite de dende", "medida": "1/3 colher de sopa" },
-      { "nome": "Azeite de oliva", "medida": "2 colheres de cha" },
+      { "nome": "Azeite de oliva", "medida": "2 colheres de chá", "gramas": "4 g", "referencia": "https://tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=w7W2G%2BufgdZTOD9pMqaihw%3D%3D" },
       { "nome": "Bacon (gordura)", "medida": "1/4 fatia" },
       { "nome": "Banha de porco", "medida": "1/4 colher de sopa" },
       { "nome": "Castanha de caju", "medida": "2 unidades" },
@@ -437,20 +438,38 @@ window.DADOS = {
     { "nome": "Quiche de espinafre", "medida": "1 fatia (120 g)", "kcal": 288, "categoria": "Salgados" },
     { "nome": "Quiche de frango", "medida": "1 unidade (100 g)", "kcal": 360, "categoria": "Salgados" },
     { "nome": "Quiche de presunto", "medida": "1 fatia (100 g)", "kcal": 385.2, "categoria": "Salgados" },
-    { "nome": "Torta de legumes", "medida": "1 fatia (110 g)", "kcal": 198, "categoria": "Salgados" }
+    { "nome": "Torta de legumes", "medida": "1 fatia (100 g)", "kcal": 216, "categoria": "Salgados" }
   ],
   "substituicoes": [
-    { "de": "1 porcao de Carboidrato", "para": "2 porcoes de Fruta (ou 1,5 de Acucar)", "kcal": 75 },
-    { "de": "1 porcao de Laticinio", "para": "2 porcoes de Carne", "kcal": 120 },
-    { "de": "1 porcao de Carne", "para": "0,5 porcao de Laticinio", "kcal": 65 },
-    { "de": "2 porcoes de Gordura", "para": "2 castanhas-do-para + 2 castanhas-de-caju (~72 kcal)", "kcal": 74 },
-    { "de": "2 porcoes de Gordura", "para": "1 castanha-do-para + 4 amendoas + 2 castanhas-de-caju (~73 kcal)", "kcal": 74 },
-    { "de": "2 porcoes de Carne (ou 1 de Laticinio)", "para": "1 medida de whey (ate 120 kcal, >=20 g proteina)", "kcal": 120 }
+    {
+      "de": "1 porção de carboidratos", "para": "2 porções de frutas ou 1,5 de açúcares",
+      "exemplo": [
+        { "grupo": "Carboidratos", "nome": "Arroz branco ou integral cozido", "porcoes": 1 },
+        { "grupo": "Frutas", "nome": "Banana", "porcoes": 2 }
+      ]
+    },
+    {
+      "de": "1 porção de laticínios", "para": "2 porções de carnes",
+      "exemplo": [
+        { "grupo": "Laticinios", "nome": "Queijo minas", "porcoes": 1 },
+        { "grupo": "Carnes", "nome": "Filé de frango", "porcoes": 2 }
+      ]
+    },
+    {
+      "de": "1 porção de carnes", "para": "½ porção de laticínios",
+      "exemplo": [
+        { "grupo": "Carnes", "nome": "Filé de frango", "porcoes": 1 },
+        { "grupo": "Laticinios", "nome": "Queijo minas", "porcoes": 0.5 }
+      ]
+    },
+    { "de": "2 porções de gorduras", "para": "11 g de castanha-do-pará + 2 castanhas-de-caju (≈ 72 kcal)" },
+    { "de": "2 porções de gorduras", "para": "5,5 g de castanha-do-pará + 4 amêndoas + 2 castanhas-de-caju (≈ 73 kcal)" },
+    { "de": "2 porções de carnes ou 1 de laticínios", "para": "1 medida de whey com até 120 kcal e pelo menos 20 g de proteína" }
   ],
   "livres": [
-    "Alface, rucula, agriao, acelga e folhas em geral (use a vontade para volume)",
-    "Cha e cafe sem acucar",
-    "Agua, agua com gas e limao",
-    "Temperos naturais (alho, limao, ervas, vinagre)"
+    "Alface, rúcula, agrião, acelga e folhas em geral",
+    "Chá e café sem açúcar",
+    "Água, água com gás e limão",
+    "Temperos naturais (alho, limão, ervas, vinagre)"
   ]
 };
